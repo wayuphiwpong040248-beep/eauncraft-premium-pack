@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "brandId": "eauncraft-premium",
-  "updatedAt": "2026-12-01T15:57:36.809Z",
+  "updatedAt": "2026-12-01T16:07:15.463Z",
   "branding": {
     "title": "E'AunCraft Premium",
     "background": {
@@ -34,7 +34,7 @@
         "type": "neoforge",
         "version": "21.1.266"
       },
-      "packVersion": "2026.12.01-6",
+      "packVersion": "2026.12.01-7",
       "enforceDirs": [
         "mods"
       ],
@@ -2866,13 +2866,6 @@
           "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/68c95ca8a6a87d26199d43ff6978bc94949329e3"
         },
         {
-          "path": "mods/bc_ef_compat-1.0.20.jar",
-          "sha1": "2a2dd785c4edef7b7eb51c808d14919675263c04",
-          "size": 28302,
-          "mode": "enforce",
-          "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/2a2dd785c4edef7b7eb51c808d14919675263c04"
-        },
-        {
           "path": "mods/bettercombat-neoforge-2.4.0+1.21.1.jar",
           "sha1": "bacbc8c86671663e9998b141c5732250c1f4d4fb",
           "size": 1045389,
@@ -2941,13 +2934,6 @@
           "size": 411934,
           "mode": "enforce",
           "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/0655348ff267e114dff016332ea7ed4527b43284"
-        },
-        {
-          "path": "mods/CustomSkinLoader_Universal-15.1.jar",
-          "sha1": "324e6921ecd576e44875981466e7f22170b6541a",
-          "size": 222917,
-          "mode": "enforce",
-          "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/324e6921ecd576e44875981466e7f22170b6541a"
         },
         {
           "path": "mods/deeperdarker-neoforge-1.21.1-1.4.1.jar",
@@ -3186,6 +3172,27 @@
           "size": 5512986,
           "mode": "enforce",
           "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/6227453d5b628b1009d6ec516a0da5b588849744"
+        },
+        {
+          "path": "mods/SL-Library-PRE-2.0-1.21.1-NeoForge.jar",
+          "sha1": "62d3790d8aa7d64c7032c9a066a857398743e822",
+          "size": 483194,
+          "mode": "enforce",
+          "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/62d3790d8aa7d64c7032c9a066a857398743e822"
+        },
+        {
+          "path": "mods/SLM-EpicFight-1.4.1-1.21.1-NeoForge.jar",
+          "sha1": "d526578967e808b3a3bc4b0c9a63a861cbf70a92",
+          "size": 300770,
+          "mode": "enforce",
+          "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/d526578967e808b3a3bc4b0c9a63a861cbf70a92"
+        },
+        {
+          "path": "mods/SLM-Shaders-3.0.1-1.21.1-NeoForge-api.jar",
+          "sha1": "15ba741255f07eb0489fe9b73c235595df9825f9",
+          "size": 591165,
+          "mode": "enforce",
+          "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/15ba741255f07eb0489fe9b73c235595df9825f9"
         },
         {
           "path": "mods/sodium-neoforge-0.6.13+mc1.21.1.jar",
