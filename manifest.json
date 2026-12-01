@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "brandId": "eauncraft-premium",
-  "updatedAt": "2026-12-01T16:07:15.463Z",
+  "updatedAt": "2026-12-01T16:16:42.179Z",
   "branding": {
     "title": "E'AunCraft Premium",
     "background": {
@@ -34,7 +34,7 @@
         "type": "neoforge",
         "version": "21.1.266"
       },
-      "packVersion": "2026.12.01-7",
+      "packVersion": "2026.12.01-8",
       "enforceDirs": [
         "mods"
       ],
@@ -2894,13 +2894,6 @@
           "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/2ceb0d9284525b6cb2a214c88cf6511cab91f601"
         },
         {
-          "path": "mods/cdmoveset-2.0-neoforge1.21.1.jar",
-          "sha1": "0c0609b51c94a95cb260c4198b655d132f6b60de",
-          "size": 19207503,
-          "mode": "enforce",
-          "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/0c0609b51c94a95cb260c4198b655d132f6b60de"
-        },
-        {
           "path": "mods/cinematiccataclysm-1.0.1-1.21.1.jar",
           "sha1": "5f9db3880861bbda3d22c98d130fad24924c2bac",
           "size": 70727,
@@ -2962,13 +2955,6 @@
           "size": 11842679,
           "mode": "enforce",
           "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/c651339154da7b9e9cf47a80fdef22c4d59cad5c"
-        },
-        {
-          "path": "mods/EF-ExtendedDatapacks-2.5.6-1.21.1-NeoForge.jar",
-          "sha1": "84dfc9d8e1069584eb4429f919859e388e3cf5a8",
-          "size": 1168488,
-          "mode": "enforce",
-          "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/84dfc9d8e1069584eb4429f919859e388e3cf5a8"
         },
         {
           "path": "mods/epic-fight-21.17.3.1-mc1.21.1-neoforge.jar",
@@ -3146,13 +3132,6 @@
           "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/3c8d34c7efe9e42fc90506acbf9fc842d36f9a42"
         },
         {
-          "path": "mods/simply-swords-epicfied-reforged-0.6.jar",
-          "sha1": "9d5aa99cf583ac74e656598d7d9ca7190ca531f4",
-          "size": 10554660,
-          "mode": "enforce",
-          "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/9d5aa99cf583ac74e656598d7d9ca7190ca531f4"
-        },
-        {
           "path": "mods/simplyswords-dualstandards-neoforge-1.0.4.jar",
           "sha1": "7fba8192863fcd683f1afc1ee292db67dd792c21",
           "size": 10453,
@@ -3172,27 +3151,6 @@
           "size": 5512986,
           "mode": "enforce",
           "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/6227453d5b628b1009d6ec516a0da5b588849744"
-        },
-        {
-          "path": "mods/SL-Library-PRE-2.0-1.21.1-NeoForge.jar",
-          "sha1": "62d3790d8aa7d64c7032c9a066a857398743e822",
-          "size": 483194,
-          "mode": "enforce",
-          "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/62d3790d8aa7d64c7032c9a066a857398743e822"
-        },
-        {
-          "path": "mods/SLM-EpicFight-1.4.1-1.21.1-NeoForge.jar",
-          "sha1": "d526578967e808b3a3bc4b0c9a63a861cbf70a92",
-          "size": 300770,
-          "mode": "enforce",
-          "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/d526578967e808b3a3bc4b0c9a63a861cbf70a92"
-        },
-        {
-          "path": "mods/SLM-Shaders-3.0.1-1.21.1-NeoForge-api.jar",
-          "sha1": "15ba741255f07eb0489fe9b73c235595df9825f9",
-          "size": 591165,
-          "mode": "enforce",
-          "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/15ba741255f07eb0489fe9b73c235595df9825f9"
         },
         {
           "path": "mods/sodium-neoforge-0.6.13+mc1.21.1.jar",
@@ -3263,13 +3221,6 @@
           "size": 20941584,
           "mode": "enforce",
           "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/b507eb376778cfd1cbecec2841c38891b26a7349"
-        },
-        {
-          "path": "mods/womplus-21.17-1.0.1.jar",
-          "sha1": "950a2c544421abd47e4dbbf70c5abcb21c89c8a8",
-          "size": 8971002,
-          "mode": "enforce",
-          "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/950a2c544421abd47e4dbbf70c5abcb21c89c8a8"
         },
         {
           "path": "mods/YungsApi-1.21.1-NeoForge-5.1.9.jar",
