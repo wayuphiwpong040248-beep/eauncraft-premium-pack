@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "brandId": "eauncraft-premium",
-  "updatedAt": "2026-11-26T16:33:25.515Z",
+  "updatedAt": "2026-12-01T12:23:09.255Z",
   "branding": {
     "title": "E'AunCraft Premium",
     "background": {
@@ -34,7 +34,7 @@
         "type": "neoforge",
         "version": "21.1.266"
       },
-      "packVersion": "2026.11.26-1",
+      "packVersion": "2026.12.01-1",
       "enforceDirs": [
         "mods"
       ],
@@ -3109,6 +3109,13 @@
           "size": 652840,
           "mode": "enforce",
           "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/e7439fa56036bfacf228269b8b89f10cbbba13fd"
+        },
+        {
+          "path": "mods/relics-1.21.1-0.12.13.jar",
+          "sha1": "04a167c548332404bacf9355f197cb84a8107804",
+          "size": 5377570,
+          "mode": "enforce",
+          "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/04a167c548332404bacf9355f197cb84a8107804"
         },
         {
           "path": "mods/rhino-2101.2.7-build.85.jar",
