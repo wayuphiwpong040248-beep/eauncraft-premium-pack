@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "brandId": "eauncraft-premium",
-  "updatedAt": "2026-12-01T12:23:09.255Z",
+  "updatedAt": "2026-12-01T12:49:27.511Z",
   "branding": {
     "title": "E'AunCraft Premium",
     "background": {
@@ -34,7 +34,7 @@
         "type": "neoforge",
         "version": "21.1.266"
       },
-      "packVersion": "2026.12.01-1",
+      "packVersion": "2026.12.01-2",
       "enforceDirs": [
         "mods"
       ],
@@ -2845,13 +2845,6 @@
           "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/81cf0e668f991f83ac8820c386fbd6c9c3602246"
         },
         {
-          "path": "mods/architectury-13.0.11-neoforge.jar",
-          "sha1": "008656a0702801174b8ec245ed7aad1921d6e9f1",
-          "size": 584734,
-          "mode": "enforce",
-          "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/008656a0702801174b8ec245ed7aad1921d6e9f1"
-        },
-        {
           "path": "mods/architectury-13.0.12-neoforge.jar",
           "sha1": "646dace27624ac08ad8d229fe15f6601a8b7fbb2",
           "size": 584731,
@@ -3083,6 +3076,13 @@
           "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/ae8e1cbd5de6cf6f450bb44cd69cd284dad690dd"
         },
         {
+          "path": "mods/OctoLib-NEOFORGE-0.6.3.3+1.21.jar",
+          "sha1": "13f9804713b57daf4b1f3a519dabd3225c51ef67",
+          "size": 546125,
+          "mode": "enforce",
+          "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/13f9804713b57daf4b1f3a519dabd3225c51ef67"
+        },
+        {
           "path": "mods/ore-vein-miner-3.2.0.jar",
           "sha1": "fc3b05733463a61ef42245a12b200fb5ceac8690",
           "size": 270204,
@@ -3158,13 +3158,6 @@
           "size": 1265683,
           "mode": "enforce",
           "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/940e93e9eaaf7db50c308c2a849a471830f6c1ea"
-        },
-        {
-          "path": "mods/sophisticatedcore-1.21.1-1.5.33.2470.jar",
-          "sha1": "93446251b8ab6f2d4b61aab8ab6a501cd3704094",
-          "size": 1845993,
-          "mode": "enforce",
-          "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/93446251b8ab6f2d4b61aab8ab6a501cd3704094"
         },
         {
           "path": "mods/sophisticatedcore-1.21.1-1.5.35.2473.jar",
