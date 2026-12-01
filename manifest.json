@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "brandId": "eauncraft-premium",
-  "updatedAt": "2026-12-01T16:16:42.179Z",
+  "updatedAt": "2026-12-01T17:14:21.409Z",
   "branding": {
     "title": "E'AunCraft Premium",
     "background": {
@@ -34,7 +34,7 @@
         "type": "neoforge",
         "version": "21.1.266"
       },
-      "packVersion": "2026.12.01-8",
+      "packVersion": "2026.12.02-1",
       "enforceDirs": [
         "mods"
       ],
@@ -2859,6 +2859,13 @@
           "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/fb6cd3be2d034dde369ffd7558c95c6daa44189e"
         },
         {
+          "path": "mods/attributefix-neoforge-1.21.1-21.1.3.jar",
+          "sha1": "7aae849f6d2a6cb1368227407ea5deb552e100ba",
+          "size": 19809,
+          "mode": "enforce",
+          "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/7aae849f6d2a6cb1368227407ea5deb552e100ba"
+        },
+        {
           "path": "mods/balm-neoforge-1.21.1-21.0.67.jar",
           "sha1": "68c95ca8a6a87d26199d43ff6978bc94949329e3",
           "size": 786010,
@@ -2885,6 +2892,13 @@
           "size": 126001,
           "mode": "enforce",
           "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/4bb208a98ef0dbe32b406b8ecf5c1c3afa157a95"
+        },
+        {
+          "path": "mods/bookshelf-neoforge-1.21.1-21.1.81.jar",
+          "sha1": "efc4cda6da4dd879f24d057ed0a6413764c9ba40",
+          "size": 328813,
+          "mode": "enforce",
+          "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/efc4cda6da4dd879f24d057ed0a6413764c9ba40"
         },
         {
           "path": "mods/carryon-neoforge-1.21.1-2.2.6.13.jar",
@@ -2955,13 +2969,6 @@
           "size": 11842679,
           "mode": "enforce",
           "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/c651339154da7b9e9cf47a80fdef22c4d59cad5c"
-        },
-        {
-          "path": "mods/epic-fight-21.17.3.1-mc1.21.1-neoforge.jar",
-          "sha1": "fb199b7bbea2fc402da28ab586e73f47e32f8fc0",
-          "size": 8578288,
-          "mode": "enforce",
-          "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/fb199b7bbea2fc402da28ab586e73f47e32f8fc0"
         },
         {
           "path": "mods/FallingTree-1.21.1-1.21.1.11.jar",
@@ -3104,6 +3111,13 @@
           "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/05be8ddcc78532b9a5520c718edc6c971cd0057c"
         },
         {
+          "path": "mods/prickle-neoforge-1.21.1-21.1.11.jar",
+          "sha1": "5174059ecf97340a0de5ef211b938de26c4eaa36",
+          "size": 84812,
+          "mode": "enforce",
+          "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/5174059ecf97340a0de5ef211b938de26c4eaa36"
+        },
+        {
           "path": "mods/puffish_attributes-0.8.3-1.21-neoforge.jar",
           "sha1": "9e6a87f790fc9281ea2685f8d4f6435d0d7c6d1f",
           "size": 235542,
@@ -3214,13 +3228,6 @@
           "size": 344392,
           "mode": "enforce",
           "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/4cfceaf50678186c8c8de2eedc1f47f46a624782"
-        },
-        {
-          "path": "mods/WeaponsOfMiracles-2.0.178.jar",
-          "sha1": "b507eb376778cfd1cbecec2841c38891b26a7349",
-          "size": 20941584,
-          "mode": "enforce",
-          "url": "https://github.com/wayuphiwpong040248-beep/eauncraft-premium-pack/releases/download/files/b507eb376778cfd1cbecec2841c38891b26a7349"
         },
         {
           "path": "mods/YungsApi-1.21.1-NeoForge-5.1.9.jar",
